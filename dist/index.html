@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>datacube-colombia — Inteligencia territorial lista para usar</title>
-  <meta name="description" content="Datacube FORCE con cobertura de todo el territorio colombiano: observaciones satelitales organizadas en grillas consistentes para análisis y toma de decisiones.">
+  <title>datacube-colombia — Observaciones ARD de Colombia</title>
+  <meta name="description" content="Datacube Sentinel-2 procesado con FORCE: reflectancia BOA, calidad QAI, VZN, HOT, DST y procedencia reproducible para análisis en Colombia.">
   <meta name="theme-color" content="#07151d">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -100,7 +100,7 @@
     }
     .site-header.scrolled { background: rgba(7,21,29,.88); backdrop-filter: blur(16px); box-shadow: 0 1px rgba(255,255,255,.08); }
     .nav { display: flex; align-items: center; justify-content: space-between; gap: 24px; color: var(--white); }
-    .brand { display: flex; align-items: center; gap: 11px; text-decoration: none; font: 700 1rem/1 "Manrope"; }
+    .brand { display: flex; align-items: center; gap: 11px; text-decoration: none; font: 700 1rem/1 "Manrope", sans-serif; }
     .brand-mark { width: 36px; height: 36px; display: grid; place-items: center; border: 1px solid rgba(184,242,46,.45); border-radius: 11px; color: var(--lime); }
     .brand-mark svg { width: 24px; }
     .nav-links { display: flex; align-items: center; gap: 28px; }
@@ -132,13 +132,13 @@
     .hero-actions { display: flex; gap: 12px; flex-wrap: wrap; margin: 34px 0 55px; }
     .hero-proof { display: flex; gap: 34px; flex-wrap: wrap; }
     .hero-proof div { padding-left: 14px; border-left: 2px solid var(--lime); }
-    .hero-proof strong { display: block; font: 700 1.35rem/1.2 "Manrope"; }
+    .hero-proof strong { display: block; font: 700 1.35rem/1.2 "Manrope", sans-serif; }
     .hero-proof span { color: #9eb1b5; font-size: .85rem; }
     .hero-note { position: absolute; right: 26px; bottom: 20px; z-index: 3; color: #93a7aa; font-size: .72rem; }
     section { padding: 112px 0; }
     .intro-grid { display: grid; grid-template-columns: .85fr 1.15fr; gap: 90px; align-items: start; }
     .intro-sticky { position: sticky; top: 110px; }
-    .definition { font: 600 clamp(1.65rem, 3vw, 2.65rem)/1.28 "Manrope"; letter-spacing: -.035em; }
+    .definition { font: 600 clamp(1.65rem, 3vw, 2.65rem)/1.28 "Manrope", sans-serif; letter-spacing: -.035em; }
     .definition em { font-style: normal; color: #2f897e; }
     .signal-list { display: grid; gap: 18px; }
     .signal {
@@ -148,13 +148,13 @@
       padding: 24px;
       border-top: 1px solid var(--line);
     }
-    .signal-number { font: 700 .85rem/1 "Manrope"; color: #4a6a70; padding-top: 4px; }
+    .signal-number { font: 700 .85rem/1 "Manrope", sans-serif; color: #4a6a70; padding-top: 4px; }
     .signal p { margin: 8px 0 0; color: var(--muted); }
     .dark-section { background: var(--ink); color: var(--white); }
     .dark-section .section-lead { color: #a9babd; }
     .flow { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-top: 55px; }
     .flow-card { border: 1px solid rgba(255,255,255,.14); border-radius: 20px; padding: 28px; min-height: 250px; background: linear-gradient(145deg, rgba(255,255,255,.06), rgba(255,255,255,.015)); }
-    .flow-icon { width: 48px; height: 48px; display: grid; place-items: center; border-radius: 14px; background: rgba(184,242,46,.1); color: var(--lime); margin-bottom: 42px; font: 700 1rem "Manrope"; }
+    .flow-icon { width: 48px; height: 48px; display: grid; place-items: center; border-radius: 14px; background: rgba(184,242,46,.1); color: var(--lime); margin-bottom: 42px; font: 700 1rem "Manrope", sans-serif; }
     .flow-card p { color: #a9babd; font-size: .94rem; margin-bottom: 0; }
     .access-strip { margin-top: 40px; display: flex; align-items: center; justify-content: space-between; gap: 24px; border-top: 1px solid rgba(255,255,255,.13); padding-top: 28px; }
     .status-pill { display: inline-flex; align-items: center; gap: 8px; color: #bed0d2; font-size: .9rem; }
@@ -189,19 +189,19 @@
     .recommendation p { color: #b8c8ca; margin: 0; }
     .next-steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 55px; counter-reset: step; }
     .next-step { border: 1px solid var(--line); background: rgba(255,255,255,.68); border-radius: var(--radius); padding: 32px; min-height: 290px; }
-    .next-step::before { counter-increment: step; content: "0" counter(step); display: grid; place-items: center; width: 46px; height: 46px; margin-bottom: 50px; border-radius: 14px; background: var(--ink); color: var(--lime); font: 700 .82rem/1 "Manrope"; }
+    .next-step::before { counter-increment: step; content: "0" counter(step); display: grid; place-items: center; width: 46px; height: 46px; margin-bottom: 50px; border-radius: 14px; background: var(--ink); color: var(--lime); font: 700 .82rem/1 "Manrope", sans-serif; }
     .next-step h3 { font-size: 1.45rem; margin-bottom: 10px; }
     .next-step p { color: var(--muted); margin: 0; }
     .next-action { display: flex; justify-content: space-between; align-items: center; gap: 24px; margin-top: 34px; padding-top: 28px; border-top: 1px solid var(--line); }
     .next-action p { color: var(--muted); margin: 0; }
     .proof-band { background: var(--lime); padding: 55px 0; }
     .proof-band .shell { display: grid; grid-template-columns: repeat(3, 1fr); gap: 35px; }
-    .proof-item strong { display: block; font: 800 clamp(2rem, 4vw, 3.6rem)/1 "Manrope"; letter-spacing: -.05em; }
+    .proof-item strong { display: block; font: 800 clamp(2rem, 4vw, 3.6rem)/1 "Manrope", sans-serif; letter-spacing: -.05em; }
     .proof-item span { display: block; margin-top: 8px; color: #395013; }
     .faq-wrap { display: grid; grid-template-columns: .75fr 1.25fr; gap: 90px; }
     details { border-top: 1px solid var(--line); padding: 21px 0; }
     details:last-child { border-bottom: 1px solid var(--line); }
-    summary { cursor: pointer; font: 700 1.08rem/1.4 "Manrope"; list-style: none; padding-right: 38px; position: relative; }
+    summary { cursor: pointer; font: 700 1.08rem/1.4 "Manrope", sans-serif; list-style: none; padding-right: 38px; position: relative; }
     summary::-webkit-details-marker { display: none; }
     summary::after { content: "+"; position: absolute; right: 4px; top: -2px; font-size: 1.55rem; color: #3d7770; }
     details[open] summary::after { content: "−"; }
@@ -230,13 +230,13 @@
     .force-explainer { background: #edf1ea; }
     .force-grid { display: grid; grid-template-columns: .8fr 1.2fr; gap: 70px; align-items: start; }
     .force-intro { position: sticky; top: 110px; }
-    .force-name { display: inline-block; margin: 18px 0 22px; padding: 8px 12px; border: 1px solid var(--line); border-radius: 9px; font: 700 .78rem/1.3 "Manrope"; letter-spacing: .04em; color: #31565d; background: rgba(255,255,255,.55); }
+    .force-name { display: inline-block; margin: 18px 0 22px; padding: 8px 12px; border: 1px solid var(--line); border-radius: 9px; font: 700 .78rem/1.3 "Manrope", sans-serif; letter-spacing: .04em; color: #31565d; background: rgba(255,255,255,.55); }
     .force-steps { display: grid; gap: 10px; }
     .force-step { width: 100%; border: 1px solid var(--line); border-radius: 18px; background: rgba(255,255,255,.66); color: var(--ink); padding: 22px 24px; text-align: left; cursor: pointer; display: grid; grid-template-columns: 54px 1fr auto; gap: 16px; align-items: center; }
     .force-step:hover, .force-step.active { background: var(--ink); color: white; border-color: var(--ink); }
-    .force-step-index { font: 700 .8rem/1 "Manrope"; color: #4b7773; }
+    .force-step-index { font: 700 .8rem/1 "Manrope", sans-serif; color: #4b7773; }
     .force-step.active .force-step-index { color: var(--lime); }
-    .force-step strong { font: 700 1.05rem/1.3 "Manrope"; }
+    .force-step strong { font: 700 1.05rem/1.3 "Manrope", sans-serif; }
     .force-step span:last-child { font-size: 1.25rem; color: #6d8589; }
     .force-detail { margin-top: 14px; padding: 30px; min-height: 220px; border-radius: 20px; background: var(--ink); color: white; }
     .force-detail .force-label { color: var(--aqua); font-size: .76rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
@@ -261,7 +261,7 @@
     .signal-preview--time { background: linear-gradient(180deg, #0d2530, #173a45); }
     .signal-preview--time svg { position: absolute; inset: 12px 16px 10px; width: calc(100% - 32px); height: calc(100% - 22px); }
     .signal-copy { padding: 23px 24px 26px; }
-    .signal-copy h4 { font: 700 1.25rem/1.2 "Manrope"; letter-spacing: -.02em; margin: 0 0 9px; }
+    .signal-copy h4 { font: 700 1.25rem/1.2 "Manrope", sans-serif; letter-spacing: -.02em; margin: 0 0 9px; }
     .signal-copy p { color: var(--muted); margin: 0; font-size: .92rem; }
     .signal-copy code { display: inline-block; margin-top: 15px; color: #28675e; font: 600 .76rem/1.4 monospace; }
     .history-note { display: flex; justify-content: space-between; gap: 30px; align-items: center; margin-top: 18px; padding: 20px 24px; border-radius: 16px; background: #dfe8dc; color: #3f5c61; }
@@ -284,7 +284,7 @@
     .delivery-option { display: grid; grid-template-columns: 44px 1fr; gap: 16px; padding: 20px; border: 1px solid rgba(255,255,255,.13); border-radius: 16px; }
     .delivery-option strong { display: block; margin-bottom: 4px; }
     .delivery-option p { margin: 0; color: #9fb1b4; font-size: .9rem; }
-    .delivery-option .badge { width: 44px; height: 44px; display: grid; place-items: center; border-radius: 12px; background: rgba(89,223,204,.1); color: var(--aqua); font: 700 .75rem "Manrope"; }
+    .delivery-option .badge { width: 44px; height: 44px; display: grid; place-items: center; border-radius: 12px; background: rgba(89,223,204,.1); color: var(--aqua); font: 700 .75rem "Manrope", sans-serif; }
     .nfs-card { padding: 34px; border-radius: 24px; color: var(--ink); background: #f7faf5; box-shadow: var(--shadow); }
     .nfs-head { display: flex; justify-content: space-between; gap: 18px; align-items: flex-start; border-bottom: 1px solid var(--line); padding-bottom: 22px; }
     .architecture-label { flex: none; padding: 6px 9px; border-radius: 999px; color: #285f57; background: #daf4e9; font-size: .72rem; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; }
@@ -299,6 +299,19 @@
     .security-list li::before { content: "✓"; position: absolute; left: 14px; color: #27786d; font-weight: 700; }
     .mount-example { margin: 24px 0 0; padding: 14px 16px; overflow-x: auto; border-radius: 12px; background: #10242d; color: #d7ef84; font: 500 .79rem/1.5 monospace; }
     .nfs-warning { margin: 18px 0 0; color: #65777b; font-size: .84rem; }
+    .scope-note { margin-top: 28px; padding: 18px 20px; border-left: 3px solid var(--lime); border-radius: 0 14px 14px 0; background: rgba(184,242,46,.09); color: #c4d2d4; }
+    .scope-note strong { color: white; }
+    .quickstart-list { display: grid; gap: 12px; }
+    .quickstart-item { padding: 22px; border: 1px solid var(--line); border-radius: 16px; background: rgba(255,255,255,.72); }
+    .quickstart-item h3 { margin-bottom: 8px; }
+    .quickstart-item p { color: var(--muted); margin-bottom: 14px; }
+    .code-block { margin: 0; padding: 15px 17px; overflow-x: auto; border-radius: 12px; background: #10242d; color: #d7ef84; font: 500 .78rem/1.55 monospace; white-space: pre-wrap; word-break: break-word; }
+    .compact-list { display: grid; gap: 10px; margin: 24px 0 0; padding: 0; list-style: none; }
+    .compact-list li { position: relative; padding-left: 26px; color: var(--muted); }
+    .compact-list li::before { content: "✓"; position: absolute; left: 0; color: #27786d; font-weight: 700; }
+    .status-banner { display: flex; justify-content: space-between; gap: 24px; align-items: center; margin-top: 34px; padding: 20px 22px; border: 1px solid var(--line); border-radius: 16px; background: rgba(255,255,255,.62); }
+    .status-banner p { margin: 0; color: var(--muted); }
+    .status-banner strong { color: var(--ink); }
     @media (max-width: 900px) {
       .nav-links { position: fixed; inset: 68px 20px auto; display: none; flex-direction: column; align-items: stretch; padding: 22px; border-radius: 18px; background: #0c242e; box-shadow: var(--shadow); }
       .nav-links.open { display: flex; }
@@ -338,7 +351,7 @@
       .quality-steps { grid-template-columns: 1fr; }
       .history-note { align-items: flex-start; flex-direction: column; }
       .history-note span { text-align: left; }
-      .access-strip, .footer-row, .next-action { align-items: flex-start; flex-direction: column; }
+      .access-strip, .footer-row, .next-action, .status-banner { align-items: flex-start; flex-direction: column; }
       .product-visual { min-height: 510px; }
       .cta-box { padding: 32px 22px; }
       .form-row { grid-template-columns: 1fr; gap: 0; }
@@ -358,11 +371,11 @@
       </a>
       <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false"><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
       <nav class="nav-links" id="navLinks" aria-label="Navegación principal">
-        <a href="#force">FORCE en español</a>
-        <a href="#aplicaciones">Aplicaciones</a>
-        <a href="#entrega">Conexión</a>
-        <a href="#siguiente">Cómo empezar</a>
-        <a class="btn" href="#contacto">Solicitar piloto</a>
+        <a href="#datos">Datos incluidos</a>
+        <a href="#force">Procesamiento</a>
+        <a href="#entrega">Acceso</a>
+        <a href="#uso">Guía de uso</a>
+        <a class="btn" href="#contacto">Solicitar acceso</a>
       </nav>
     </div>
   </header>
@@ -373,24 +386,24 @@
       <div class="hero-shade"></div>
       <div class="shell">
         <div class="hero-content">
-          <span class="eyebrow">Datos satelitales para Colombia</span>
-          <h1>El territorio,<br>explicado a través del tiempo.</h1>
-          <p class="lead">Transformamos imágenes satelitales en un datacube consistente para Colombia: menos tiempo preparando datos, más tiempo encontrando respuestas.</p>
+          <span class="eyebrow">Observaciones Sentinel-2 · FORCE ARD</span>
+          <h1>Datos observados.<br>Listos para construir.</h1>
+          <p class="lead">Un datacube reproducible de reflectancia de superficie y calidad por píxel. Conservamos cada observación —incluidas las nubes— para que tu equipo decida los filtros, índices y modelos posteriores.</p>
           <div class="hero-actions">
-            <a class="btn" href="#contacto">Diseñar un piloto</a>
-            <a class="btn btn--ghost" href="#force">Entender FORCE</a>
+            <a class="btn" href="#contacto">Solicitar acceso piloto</a>
+            <a class="btn btn--ghost" href="#datos">Ver qué incluye</a>
           </div>
           <div class="hero-proof" aria-label="Características principales">
             <div><strong>10 m</strong><span>detalle espacial Sentinel-2</span></div>
-            <div><strong>1.410</strong><span>grillas de 30 km con territorio colombiano</span></div>
-            <div><strong>ARD</strong><span>datos listos para análisis</span></div>
+            <div><strong>5 activos</strong><span>BOA · QAI · VZN · HOT · DST</span></div>
+            <div><strong>COG</strong><span>formato listo para HTTPS</span></div>
           </div>
         </div>
       </div>
       <span class="hero-note">Visual conceptual · no representa una escena o fecha específica</span>
     </section>
 
-    <div class="pilot-note">Cobertura espacial nacional. La grilla abarca todo el territorio colombiano; la disponibilidad temporal depende del sensor, las nubes y la calidad de cada observación.</div>
+    <div class="pilot-note">Estado actual: piloto técnico validado en la celda andina X0034_Y0036 para 2025. La expansión a otras celdas se confirma por solicitud; la grilla nacional no significa que todo el histórico ya esté publicado.</div>
 
     <section id="que-es">
       <div class="shell intro-grid">
@@ -400,12 +413,12 @@
           <p class="section-lead">Un datacube organiza el territorio por lugar, fecha y variable. Así, cada nueva observación se compara con las anteriores sin reconstruir el proceso desde cero.</p>
         </div>
         <div>
-          <p class="definition">No entregamos una carpeta de archivos aislados. Entregamos una base territorial <em>alineada, documentada y repetible</em> para responder preguntas en el tiempo.</p>
+          <p class="definition">No prometemos un mapa “sin nubes”. Entregamos la <em>observación original corregida</em>, su calidad y su procedencia para que cada análisis sea auditable.</p>
           <div class="signal-list">
             <article class="signal"><span class="signal-number">01</span><div><h3>Geometría estable</h3><p>La misma proyección, resolución y cuadrícula mantienen cada observación comparable píxel a píxel.</p></div></article>
-            <article class="signal"><span class="signal-number">02</span><div><h3>Calidad incorporada</h3><p>Las bandas de reflectancia y calidad permiten separar información útil de nubes, sombras y valores no válidos.</p></div></article>
-            <article class="signal"><span class="signal-number">03</span><div><h3>Historia consultable</h3><p>Las series temporales permiten observar tendencias, estacionalidad y cambios en lugar de mirar una sola fotografía.</p></div></article>
-            <article class="signal"><span class="signal-number">04</span><div><h3>Procesos reproducibles</h3><p>Cada producto puede reconstruirse con parámetros, versiones y evidencia de procesamiento trazables.</p></div></article>
+            <article class="signal"><span class="signal-number">02</span><div><h3>Calidad explícita</h3><p>QAI identifica nubes, sombras, buffers y otras condiciones; BOA no borra esos píxeles automáticamente.</p></div></article>
+            <article class="signal"><span class="signal-number">03</span><div><h3>Observaciones completas</h3><p>La política 100/100/100 evita descartar escenas por nubosidad antes de que el usuario aplique su propio criterio.</p></div></article>
+            <article class="signal"><span class="signal-number">04</span><div><h3>Procedencia reproducible</h3><p>Parámetros, imagen de FORCE, inventario de entradas, registros y resultados de validación acompañan cada ejecución.</p></div></article>
           </div>
         </div>
       </div>
@@ -413,19 +426,19 @@
 
     <section class="dark-section" id="como-funciona">
       <div class="shell">
-        <span class="eyebrow">La cadena de valor</span>
-        <h2>Del satélite a una decisión.</h2>
-        <p class="section-lead">La complejidad técnica queda detrás de una cadena clara de ingestión, corrección, organización y entrega.</p>
+        <span class="eyebrow">La cadena ARD</span>
+        <h2>Del satélite a una observación confiable.</h2>
+        <p class="section-lead">El alcance base termina en datos observados y documentados. Los índices, composiciones y modelos pertenecen al flujo posterior de cada usuario.</p>
         <div class="flow">
-          <article class="flow-card"><div class="flow-icon">01</div><h3>Ingesta</h3><p>Seleccionamos observaciones Landsat y Sentinel-2 para la zona y el periodo de interés.</p></article>
+          <article class="flow-card"><div class="flow-icon">01</div><h3>Ingesta</h3><p>Inventariamos todas las adquisiciones Sentinel-2 de la zona y el periodo, incluso las escenas completamente nubladas.</p></article>
           <article class="flow-card"><div class="flow-icon">02</div><h3>Nivel 2 ARD</h3><p>FORCE detecta nubes y sombras, corrige las escenas y crea reflectancia y calidad comparables.</p></article>
           <article class="flow-card"><div class="flow-icon">03</div><h3>Datacube</h3><p>Las observaciones se ordenan en grillas de 30 km, con píxeles de 10 m, sobre una estructura espacial estable.</p></article>
-          <article class="flow-card"><div class="flow-icon">04</div><h3>Producto</h3><p>Generamos índices, estadísticas temporales, recortes y entregables para cada caso de uso.</p></article>
+          <article class="flow-card"><div class="flow-icon">04</div><h3>Entrega observada</h3><p>Publicamos BOA, QAI, VZN, HOT y DST con metadatos, procedencia y una ruta de acceso de solo lectura.</p></article>
         </div>
         <div class="access-strip">
-          <div><strong>Conexión gradual</strong><br><span style="color:#9fb2b5">Empieza simple y escala con tu operación.</span></div>
-          <div class="status-pill"><i></i> Hoy: entregas piloto por lote</div>
-          <div class="status-pill"><i style="background:var(--aqua)"></i> Propuesto: NFS privado, catálogo STAC y API</div>
+          <div><strong>Producto base congelado</strong><br><span style="color:#9fb2b5">Sin NDVI, BAP ni gap-fill dentro del ARD comercial.</span></div>
+          <div class="status-pill"><i></i> Hoy: piloto validado</div>
+          <div class="status-pill"><i style="background:var(--aqua)"></i> Siguiente etapa: HTTPS + STAC</div>
         </div>
       </div>
     </section>
@@ -436,9 +449,9 @@
           <div class="force-intro">
             <span class="eyebrow">FORCE en español</span>
             <span class="force-name">Framework for Operational Radiometric Correction for Environmental monitoring</span>
-            <h2>El motor que convierte imágenes en información.</h2>
-            <p class="section-lead">FORCE es software para procesar archivos de observación de la Tierra. Automatiza la preparación de grandes volúmenes de imágenes Landsat y Sentinel-2 y su análisis como series de tiempo.</p>
-            <p class="section-lead">Nuestro servicio traduce esa potencia técnica a productos documentados, soporte en español y formas de entrega que el equipo del cliente pueda usar.</p>
+            <h2>El motor que prepara las observaciones.</h2>
+            <p class="section-lead">FORCE corrige y organiza grandes volúmenes de observaciones satelitales. Nuestra configuración de producción conserva BOA aun cuando QAI marca nube, de modo que el filtro posterior sigue siendo una decisión del usuario.</p>
+            <p class="section-lead">El procesamiento usa una versión de contenedor fijada, parámetros archivados y una cuadrícula EPSG:9377 de 30 km con píxeles de 10 m.</p>
             <a href="https://force-eo.readthedocs.io/en/latest/" target="_blank" rel="noopener" style="display:inline-block;margin-top:12px;color:#286f66;font-weight:700">Documentación técnica original de FORCE</a>
           </div>
           <div>
@@ -450,74 +463,69 @@
             </div>
             <div class="force-detail" aria-live="polite">
               <span class="force-label" id="forceLabel">Entrada</span>
-              <h3 id="forceTitle">Landsat y Sentinel-2 observan el territorio</h3>
+              <h3 id="forceTitle">Sentinel-2 observa el territorio</h3>
               <p id="forceText">Partimos de imágenes de archivo adquiridas para una zona y periodo. Una escena todavía necesita correcciones y control de calidad antes de comparar fechas o calcular indicadores.</p>
             </div>
           </div>
         </div>
         <div class="catalog-head">
-          <div><span class="eyebrow">Ejemplos de productos</span><h3>Una misma historia, distintas formas de verla.</h3></div>
-          <p>Las bandas espectrales pueden combinarse para inspección visual o transformarse en índices y métricas temporales. Cada producto ilumina una pregunta distinta y conserva la máscara de calidad utilizada.</p>
+          <div><span class="eyebrow">Datos incluidos</span><h3 id="datos">Cinco activos por observación.</h3></div>
+          <p>Éste es el contrato del producto ARD. Los cinco activos se publican como Cloud Optimized GeoTIFF junto con fecha, sensor, celda, parámetros y procedencia de procesamiento.</p>
         </div>
         <div class="signal-catalog">
           <article class="signal-product">
             <div class="signal-preview signal-preview--rgb"></div>
-            <div class="signal-copy"><h4>RGB · color natural</h4><p>Una vista cercana a lo que percibe el ojo humano. Sirve para interpretar coberturas, agua, suelo expuesto, infraestructura y contexto territorial.</p><code>rojo · verde · azul</code></div>
+            <div class="signal-copy"><h4>BOA · reflectancia</h4><p>Diez bandas Sentinel-2 corregidas a reflectancia de superficie y ajustadas a una geometría común. Es la entrada para índices, composiciones y modelos.</p><code>10 bandas · Int16 · 10 m</code></div>
           </article>
           <article class="signal-product">
             <div class="signal-preview signal-preview--cir"></div>
-            <div class="signal-copy"><h4>CIR · infrarrojo color</h4><p>Asigna el infrarrojo cercano al canal rojo para resaltar vegetación activa y facilitar la lectura de humedad, agua y coberturas.</p><code>NIR · rojo · verde</code></div>
+            <div class="signal-copy"><h4>QAI · calidad por píxel</h4><p>Bitmask obligatorio con nube, buffer de nube, cirrus, sombra, nieve, agua, saturación y otras condiciones necesarias para filtrar.</p><code>usar junto a BOA</code></div>
           </article>
           <article class="signal-product">
             <div class="signal-preview signal-preview--ndvi"></div>
-            <div class="signal-copy"><h4>NDVI · vegetación</h4><p>Expresa la respuesta relativa de la vegetación. Puede analizarse por fecha, temporada, percentiles o tendencia entre años.</p><code>(NIR − rojo) / (NIR + rojo)</code></div>
+            <div class="signal-copy"><h4>VZN · ángulo de vista</h4><p>Ángulo cenital de observación, útil para controlar geometría y evaluar comparabilidad entre adquisiciones.</p><code>1 banda auxiliar</code></div>
           </article>
           <article class="signal-product signal-product--wide">
             <div class="signal-preview signal-preview--nbr"></div>
-            <div class="signal-copy"><h4>NBR · incendios y recuperación</h4><p>Combina infrarrojo cercano e infrarrojo de onda corta. Ayuda a delimitar señales asociadas a áreas quemadas y a observar su recuperación; requiere comparación temporal y validación.</p><code>(NIR − SWIR2) / (NIR + SWIR2)</code></div>
+            <div class="signal-copy"><h4>HOT · señal de bruma</h4><p>Haze Optimized Transformation para caracterizar bruma residual y apoyar la selección de observaciones en análisis posteriores.</p><code>1 banda auxiliar</code></div>
           </article>
           <article class="signal-product signal-product--wide">
-            <div class="signal-preview signal-preview--time">
-              <svg viewBox="0 0 420 76" role="img" aria-label="Serie temporal conceptual con observaciones Landsat y Sentinel-2">
-                <path d="M4 58 C42 44 59 61 91 39 S145 50 177 31 S229 45 263 22 S322 36 356 17 S391 21 416 8" fill="none" stroke="#b8f22e" stroke-width="3"/>
-                <path d="M4 66H416" stroke="rgba(255,255,255,.25)"/><g fill="#59dfcc"><circle cx="4" cy="58" r="3"/><circle cx="91" cy="39" r="3"/><circle cx="177" cy="31" r="3"/><circle cx="263" cy="22" r="3"/><circle cx="356" cy="17" r="3"/><circle cx="416" cy="8" r="3"/></g>
-              </svg>
-            </div>
-            <div class="signal-copy"><h4>Series de tiempo · décadas de contexto</h4><p>La profundidad histórica de Landsat permite estudiar cambios desde los años ochenta; Sentinel-2 aporta mayor detalle espacial y observaciones desde 2016. Las fechas efectivamente disponibles se verifican para cada zona.</p><code>Landsat desde 1984 · Sentinel-2 desde 2016</code></div>
+            <div class="signal-preview signal-preview--time"></div>
+            <div class="signal-copy"><h4>DST · distancia a contaminación</h4><p>Distancia a nube, sombra de nube y nieve. No reemplaza la máscara QAI; sirve como criterio adicional de selección.</p><code>1 banda auxiliar</code></div>
           </article>
         </div>
-        <div class="history-note"><strong>De una imagen a una evidencia temporal</strong><span>Los rangos históricos son capacidades potenciales de los archivos satelitales. La cobertura útil depende de sensor, zona, nubes, calidad y disponibilidad en nuestro datacube.</span></div>
+        <div class="history-note"><strong>Los derivados quedan en manos del usuario</strong><span>RGB, NDVI, BAP, gap-fill, percentiles y modelos no forman parte del ARD base. Pueden generarse después con FORCE, GDAL, QGIS, Rasterio u otra herramienta.</span></div>
 
         <div class="quality-panel">
           <div class="quality-grid">
-            <div><span class="eyebrow">Trabajo antes del análisis</span><h3>Limpiar y organizar es gran parte del valor.</h3><p class="quality-lead">Descargar imágenes no crea un datacube. FORCE ejecuta una cadena sistemática para que distintas fechas y sensores puedan compararse con criterios explícitos de calidad.</p></div>
+            <div><span class="eyebrow">Configuración de referencia</span><h3>Conservar primero. Filtrar después.</h3><p class="quality-lead">La nubosidad no se convierte en nodata dentro de BOA. QAI conserva la condición de cada píxel y permite filtros estrictos o flexibles sin reprocesar el archivo satelital.</p></div>
             <div class="quality-steps">
-              <article class="quality-step"><small>01</small><strong>Nubes y sombras</strong><p>Detección avanzada y máscaras por píxel para excluir observaciones contaminadas.</p></article>
-              <article class="quality-step"><small>02</small><strong>Control de calidad</strong><p>Revisión de escenas y registro de píxeles válidos, agua, nieve, saturación y otras condiciones.</p></article>
-              <article class="quality-step"><small>03</small><strong>Correcciones físicas</strong><p>Corrección atmosférica, topográfica, de adyacencia y de geometría de observación cuando aplica.</p></article>
-              <article class="quality-step"><small>04</small><strong>Armonización</strong><p>Resoluciones, proyección y bandas se llevan a una estructura coherente para el análisis.</p></article>
-              <article class="quality-step"><small>05</small><strong>Corregistro</strong><p>Las imágenes se alinean para que el mismo píxel represente el mismo lugar entre fechas.</p></article>
-              <article class="quality-step"><small>06</small><strong>Grillas y trazabilidad</strong><p>Los datos se ordenan en grillas de 30 km, con metadatos y parámetros reproducibles.</p></article>
+              <article class="quality-step"><small>01</small><strong>100 / 100 / 100</strong><p>Sin descarte previo por nubosidad de catálogo, frame o celda.</p></article>
+              <article class="quality-step"><small>02</small><strong>ERASE_CLOUDS = FALSE</strong><p>BOA conserva los valores; QAI registra nube, sombra y buffers.</p></article>
+              <article class="quality-step"><small>03</small><strong>Correcciones físicas</strong><p>Atmósfera, topografía, adyacencia y BRDF activadas para la geometría andina.</p></article>
+              <article class="quality-step"><small>04</small><strong>Cuadrícula estable</strong><p>EPSG:9377, 10 m y celdas de 30 × 30 km sin solapamiento.</p></article>
+              <article class="quality-step"><small>05</small><strong>COG comprimido</strong><p>GeoTIFF optimizado para lectura parcial y remota sin descargar todo el archivo.</p></article>
+              <article class="quality-step"><small>06</small><strong>Procedencia</strong><p>Configuración resuelta, colas, hashes, registros y versión exacta del contenedor.</p></article>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="aplicaciones">
+    <section id="derivados">
       <div class="shell">
-        <span class="eyebrow">Productos posibles</span>
-        <h2>Datos que se convierten<br>en señales de negocio.</h2>
-        <p class="section-lead">El datacube es la infraestructura. El valor aparece cuando se transforma en un producto que responde una decisión concreta.</p>
+        <span class="eyebrow">Después del datacube</span>
+        <h2>Tu equipo decide<br>cómo usar las observaciones.</h2>
+        <p class="section-lead">Estos son ejemplos de postprocesamiento, no activos incluidos en el producto base. BOA y QAI permiten construirlos con el filtro de calidad adecuado para cada aplicación.</p>
         <div class="products-grid">
           <article class="product-visual">
             <img src="assets/ndvi-analysis.png" alt="Transformación conceptual de una imagen de terreno en un índice de vegetación NDVI">
-            <div class="product-copy"><span class="eyebrow">Ejemplo de producto</span><h3>NDVI y vigor de la vegetación</h3><p>Compara fechas, resume temporadas y localiza patrones de cambio con índices escalados y listos para SIG.</p></div>
+            <div class="product-copy"><span class="eyebrow">Ejemplo generado por el usuario</span><h3>NDVI y vigor de la vegetación</h3><p>Un índice derivado de BOA después de aplicar QAI. No sustituye las observaciones ni se entrega como parte del ARD.</p></div>
           </article>
           <div class="product-stack">
-            <article class="mini-card"><span class="tag">Composiciones</span><h3>RGB y CIR</h3><p>Vistas de color natural y falso color para interpretar el territorio con bandas visibles e infrarrojas.</p></article>
-            <article class="mini-card"><span class="tag">Cambio</span><h3>NBR y series históricas</h3><p>Comparación antes/después, tendencias y trayectorias de recuperación con observaciones válidas.</p></article>
-            <article class="mini-card"><span class="tag">A medida</span><h3>Índices y métricas temporales</h3><p>NDVI, percentiles, composiciones, estadísticas y recortes adaptados a la decisión.</p></article>
+            <article class="mini-card"><span class="tag">Visualización</span><h3>RGB y CIR</h3><p>Combinaciones de bandas BOA en QGIS, GDAL o FORCE.</p></article>
+            <article class="mini-card"><span class="tag">Selección</span><h3>BAP</h3><p>Mejor píxel observado según QAI, DST, HOT y distancia temporal.</p></article>
+            <article class="mini-card"><span class="tag">Modelado</span><h3>Gap-fill e índices</h3><p>Estimaciones temporales e índices creados bajo la responsabilidad metodológica del usuario.</p></article>
           </div>
         </div>
 
@@ -533,71 +541,73 @@
     <section class="delivery" id="entrega">
       <div class="shell delivery-layout">
         <div>
-          <span class="eyebrow">Conexión con el cliente</span>
-          <h2>Los datos llegan por el canal adecuado.</h2>
-          <p class="section-lead">La web explica y gestiona el servicio. Los rásteres no viajan a través de esta página: se entregan desde nuestra infraestructura mediante un canal separado y controlado.</p>
+          <span class="eyebrow">Acceso fuera de nuestra red</span>
+          <h2>HTTPS será la puerta principal.</h2>
+          <p class="section-lead">El cliente no necesita compartir nuestra red ni montar una IP privada. Los COG se sirven desde almacenamiento de objetos compatible con S3; STAC permite descubrirlos y enlaces firmados controlan el acceso.</p>
           <div class="delivery-options">
-            <article class="delivery-option"><span class="badge">01</span><div><strong>Descarga HTTPS</strong><p>La opción simple para pilotos, entregas puntuales y equipos SIG.</p></div></article>
-            <article class="delivery-option"><span class="badge">02</span><div><strong>NFS privado</strong><p>Montaje directo para cargas Linux, volúmenes grandes y procesos recurrentes.</p></div></article>
-            <article class="delivery-option"><span class="badge">03</span><div><strong>STAC / API</strong><p>Evolución prevista para descubrir activos e integrar aplicaciones.</p></div></article>
+            <article class="delivery-option"><span class="badge">01</span><div><strong>COG por HTTPS</strong><p>Lectura completa o por ventanas desde QGIS, GDAL, Rasterio y navegadores compatibles.</p></div></article>
+            <article class="delivery-option"><span class="badge">02</span><div><strong>Catálogo STAC</strong><p>Búsqueda por celda, fecha, sensor y activo sin recorrer carpetas manualmente.</p></div></article>
+            <article class="delivery-option"><span class="badge">03</span><div><strong>NFS privado opcional</strong><p>Solo para integraciones Linux/HPC dentro de una VPN administrada; nunca como requisito ni expuesto a internet.</p></div></article>
           </div>
+          <div class="scope-note"><strong>La web no transporta los rásteres.</strong> Este sitio documenta el servicio y recibe solicitudes. Los datos se sirven desde una capa separada, auditable y revocable.</div>
         </div>
         <article class="nfs-card">
-          <div class="nfs-head"><div><span class="eyebrow">Arquitectura NFS propuesta</span><h3 style="font-size:1.7rem;margin:14px 0 0">NFSv4 dentro de una red privada</h3></div><span class="architecture-label">Por validar</span></div>
-          <div class="nfs-flow" aria-label="Flujo de conexión NFS">
-            <div class="nfs-node"><small>Nuestro servidor</small><strong>Exportación aislada por cliente</strong></div><span class="nfs-link" aria-hidden="true"></span>
-            <div class="nfs-node"><small>Canal seguro</small><strong>VPN sitio a sitio o túnel privado</strong></div><span class="nfs-link" aria-hidden="true"></span>
-            <div class="nfs-node"><small>Red del cliente</small><strong>Punto de montaje autorizado</strong></div>
+          <div class="nfs-head"><div><span class="eyebrow">Arquitectura de distribución</span><h3 style="font-size:1.7rem;margin:14px 0 0">COG + objetos + STAC</h3></div><span class="architecture-label">Siguiente etapa</span></div>
+          <div class="nfs-flow" aria-label="Flujo de acceso HTTPS al datacube">
+            <div class="nfs-node"><small>Almacenamiento</small><strong>COG y procedencia inmutables</strong></div><span class="nfs-link" aria-hidden="true"></span>
+            <div class="nfs-node"><small>Descubrimiento</small><strong>Catálogo STAC por HTTPS</strong></div><span class="nfs-link" aria-hidden="true"></span>
+            <div class="nfs-node"><small>Cliente</small><strong>QGIS · Python · FORCE</strong></div>
           </div>
-          <ul class="security-list"><li>NFSv4; puerto no expuesto a internet</li><li>Kerberos con cifrado <code>sec=krb5p</code></li><li>Acceso de solo lectura por defecto</li><li><code>root_squash</code> y mínimos privilegios</li><li>Ruta y credenciales por cliente</li><li>Registro, alertas y revocación</li></ul>
-          <pre class="mount-example">mount -t nfs4 -o ro,sec=krb5p nfs.privado:/productos /datos/datacube-colombia</pre>
-          <p class="nfs-warning">Nunca publicaríamos NFS directamente en internet. Antes de activar un cliente se validan red, DNS, identidad, rendimiento, permisos y soporte operativo.</p>
+          <ul class="security-list"><li>TLS y dominio público estable</li><li>Enlaces firmados con vencimiento</li><li>Prefijo aislado por cliente</li><li>Permisos de solo lectura</li><li>Checksums y procedencia</li><li>Registro y revocación de acceso</li></ul>
+          <pre class="mount-example">https://&lt;endpoint-asignado&gt;/stac/catalog.json&#10;https://&lt;endpoint-asignado&gt;/X0034_Y0036/..._BOA.tif</pre>
+          <p class="nfs-warning">Las direcciones son ilustrativas: el endpoint se entrega al activar el acceso. No publicamos IP privadas, rutas internas ni credenciales en este sitio.</p>
         </article>
       </div>
     </section>
 
-    <section class="planner" id="conexion">
+    <section class="planner" id="uso">
       <div class="shell planner-grid">
         <div>
-          <span class="eyebrow">Encuentra tu punto de entrada</span>
-          <h2>No todos necesitan una API desde el primer día.</h2>
-          <p class="section-lead">Elige el nivel de integración según tu equipo, frecuencia y área. Esta recomendación es orientativa para diseñar un piloto.</p>
+          <span class="eyebrow">Guía de uso</span>
+          <h2>No necesitas instalar FORCE para leer el datacube.</h2>
+          <p class="section-lead">Un enlace HTTPS firmado puede abrirse directamente como COG. FORCE solo es necesario si quieres ejecutar sus filtros y módulos temporales sobre las observaciones.</p>
+          <ul class="compact-list">
+            <li>QGIS: añade el enlace firmado como fuente ráster.</li>
+            <li>GDAL y Rasterio: leen ventanas remotas sin descargar el COG completo.</li>
+            <li>QAI debe aplicarse antes de interpretar o modelar BOA.</li>
+            <li>Metadatos y procedencia se descargan junto a los activos.</li>
+          </ul>
         </div>
-        <form class="planner-panel" id="pathFinder">
-          <div class="field"><label>¿Cómo quieres usar los datos?</label><div class="options">
-            <label class="option"><input type="radio" name="access" value="descarga" checked><span>Descarga SIG</span></label>
-            <label class="option"><input type="radio" name="access" value="notebook"><span>Python / notebook</span></label>
-            <label class="option"><input type="radio" name="access" value="api"><span>Integración API</span></label>
-          </div></div>
-          <div class="field"><label>¿Con qué frecuencia?</label><div class="options">
-            <label class="option"><input type="radio" name="frequency" value="puntual" checked><span>Una vez</span></label>
-            <label class="option"><input type="radio" name="frequency" value="mensual"><span>Mensual</span></label>
-            <label class="option"><input type="radio" name="frequency" value="continua"><span>Continua</span></label>
-          </div></div>
-          <div class="recommendation" aria-live="polite"><small>Próximo paso</small><h3 id="resultStep">Validar con una muestra</h3><p id="resultText">Un recorte piloto con producto derivado y documentación es la forma más rápida de validar valor.</p></div>
-        </form>
+        <div class="planner-panel quickstart-list">
+          <article class="quickstart-item"><h3>1. Inspeccionar un COG remoto</h3><p>Usa el enlace asignado; no copies la dirección ilustrativa literalmente.</p><pre class="code-block">gdalinfo "/vsicurl/https://&lt;endpoint-asignado&gt;/..._BOA.tif"</pre></article>
+          <article class="quickstart-item"><h3>2. Leer una ventana con Python</h3><p>Rasterio abre el activo HTTPS y solicita únicamente los bloques necesarios.</p><pre class="code-block">import rasterio
+
+with rasterio.open(url) as src:
+    window = src.read(1, window=((0, 1024), (0, 1024)))</pre></article>
+          <article class="quickstart-item"><h3>3. Instalar FORCE solo si lo necesitas</h3><p>La imagen de referencia está fijada por versión y digest para reproducibilidad.</p><pre class="code-block">docker pull davidfrantz/force:3.10.04@sha256:5e744754d2c8b23060aa520c45c775b0e135667f3e4fb6d1c64de328b722c6d5</pre></article>
+        </div>
       </div>
     </section>
 
     <section id="siguiente">
       <div class="shell">
-        <span class="eyebrow">Qué pasa después</span>
-        <h2>De una pregunta a un piloto concreto.</h2>
-        <p class="section-lead">No necesitas elegir un plan. Primero entendemos el problema y comprobamos si los datos satelitales pueden aportar una respuesta útil.</p>
+        <span class="eyebrow">Activación de acceso</span>
+        <h2>De una cobertura a un endpoint seguro.</h2>
+        <p class="section-lead">El piloto comprueba que tu equipo puede descubrir, leer y filtrar el ARD antes de ampliar volumen, años o territorio.</p>
         <div class="next-steps">
-          <article class="next-step"><h3>Cuéntanos el reto</h3><p>Comparte la zona, el periodo y la decisión que quieres apoyar. Una pregunta concreta basta para comenzar.</p></article>
-          <article class="next-step"><h3>Revisamos viabilidad</h3><p>Confirmamos sensores, cobertura, nubes, datos disponibles y el entregable más útil para tu equipo.</p></article>
-          <article class="next-step"><h3>Definimos el piloto</h3><p>Acordamos un alcance pequeño y un resultado medible antes de pensar en una operación recurrente.</p></article>
+          <article class="next-step"><h3>Define cobertura</h3><p>Indica celdas o área, años, frecuencia esperada y usuarios que necesitarán acceso.</p></article>
+          <article class="next-step"><h3>Recibe una muestra</h3><p>Entregamos COG, QAI, catálogo y procedencia para validar lectura en QGIS o Python.</p></article>
+          <article class="next-step"><h3>Activa producción</h3><p>Acordamos retención, actualización, permisos, soporte y objetivos de disponibilidad.</p></article>
         </div>
-        <div class="next-action"><p>La primera conversación sirve para saber si tiene sentido avanzar.</p><a class="btn btn--dark" href="#contacto">Contar mi caso</a></div>
+        <div class="next-action"><p>La primera prueba debe validar el acceso y la calidad del ARD, no un índice específico.</p><a class="btn btn--dark" href="#contacto">Solicitar una muestra</a></div>
       </div>
     </section>
 
     <div class="proof-band">
       <div class="shell">
-        <div class="proof-item"><strong>Menos fricción</strong><span>Datos preparados antes de que empiece el análisis.</span></div>
-        <div class="proof-item"><strong>Más contexto</strong><span>Fechas comparables, no imágenes aisladas.</span></div>
-        <div class="proof-item"><strong>Más control</strong><span>Procesos versionados y parámetros trazables.</span></div>
+        <div class="proof-item"><strong>Observado</strong><span>Reflectancia y calidad, sin imponer un derivado.</span></div>
+        <div class="proof-item"><strong>Remoto</strong><span>COG por HTTPS; no exige estar en nuestra red.</span></div>
+        <div class="proof-item"><strong>Trazable</strong><span>Procesos versionados y parámetros reproducibles.</span></div>
       </div>
     </div>
 
@@ -605,21 +615,21 @@
       <div class="shell faq-wrap">
         <div><span class="eyebrow">Preguntas frecuentes</span><h2>Lo esencial, sin letra pequeña.</h2></div>
         <div>
-          <details open><summary>¿El datacube cubre toda Colombia?</summary><p>Sí. La grilla nacional contiene 1.410 celdas de 30 × 30 km que intersectan el territorio colombiano, incluidas las áreas insulares presentes en el límite utilizado. La cobertura espacial nacional no significa que todas las fechas estén libres de nubes; para cada solicitud confirmamos sensores, observaciones válidas y profundidad histórica.</p></details>
-          <details><summary>¿Qué hace FORCE exactamente?</summary><p>Convierte imágenes satelitales en datos corregidos y organizados, filtra observaciones mediante información de calidad y ejecuta análisis temporales. En esta página explicamos en español los conceptos necesarios para usar el servicio sin depender de documentación en inglés.</p></details>
-          <details><summary>¿Necesito ser especialista en teledetección?</summary><p>No. Puedes recibir un raster listo para QGIS o ArcGIS, una tabla de resultados o un flujo para Python. La complejidad depende del nivel de integración que elijas.</p></details>
-          <details><summary>¿Qué significa “listo para análisis”?</summary><p>Que las imágenes han sido corregidas, alineadas en una cuadrícula estable y acompañadas de información de calidad. Aun así, cada producto requiere una definición clara y validación para su uso previsto.</p></details>
-          <details><summary>¿Puedo pedir un índice diferente de NDVI?</summary><p>Sí. NDVI es un ejemplo. El catálogo puede crecer con otros índices espectrales, composiciones temporales y estadísticas, siempre que las bandas y observaciones disponibles soporten el cálculo.</p></details>
-          <details><summary>¿Desde qué año hay imágenes?</summary><p>El archivo Landsat permite construir series potenciales desde 1984 y Sentinel-2 aporta observaciones de mayor detalle desde 2016. Para cada solicitud verificamos cobertura efectiva, nubes, calidad, sensor y fechas disponibles antes de confirmar el histórico.</p></details>
-          <details><summary>¿Cómo se conectaría mi empresa?</summary><p>El piloto comienza con entregas por lote. Para operaciones recurrentes se puede evolucionar hacia almacenamiento compartido, catálogo STAC o API, según volumen, seguridad y frecuencia.</p></details>
-          <details><summary>¿NFS funciona desde esta página web?</summary><p>No. La web es el punto comercial y documental. NFS se configura entre servidores a través de una red privada; el cliente monta únicamente la ruta autorizada. Para usuarios sin infraestructura Linux ofrecemos descargas HTTPS u otras modalidades.</p></details>
+          <details open><summary>¿El datacube nacional completo ya está publicado?</summary><p>No. La cuadrícula está diseñada para Colombia, pero el estado validado actual es un piloto Sentinel-2 de 2025 en la celda andina X0034_Y0036. Confirmamos y procesamos nueva cobertura según el alcance acordado.</p></details>
+          <details><summary>¿Los BOA contienen los valores originales?</summary><p>Contienen reflectancia de superficie corregida por FORCE, no los números digitales Level-1 sin procesar. Con <code>ERASE_CLOUDS = FALSE</code>, los valores de píxeles nublados se conservan y QAI indica su condición.</p></details>
+          <details><summary>¿El producto elimina todas las nubes?</summary><p>No. El producto base conserva todas las observaciones y entrega QAI para enmascarar nube, cirrus, sombra y buffers. Un compuesto “sin nubes” es un producto posterior y siempre depende de cobertura temporal y del criterio aplicado.</p></details>
+          <details><summary>¿Qué incluye exactamente una observación?</summary><p>BOA de diez bandas, QAI, VZN, HOT y DST en COG, además de metadatos de adquisición y procedencia del procesamiento. NDVI, BAP y gap-fill no están incluidos en el ARD base.</p></details>
+          <details><summary>¿Necesito instalar FORCE?</summary><p>No para leer los archivos. QGIS, GDAL y Rasterio pueden abrir los COG por HTTPS. Instala FORCE solo si deseas ejecutar sus filtros, composiciones o análisis temporales.</p></details>
+          <details><summary>¿Cómo accede una empresa fuera de su red?</summary><p>La arquitectura objetivo usa COG por HTTPS, catálogo STAC y enlaces firmados con vencimiento. No exige VPN ni una IP de nuestra red. El endpoint de producción se entregará al activar el servicio.</p></details>
+          <details><summary>¿Por qué no publicar NFS en internet?</summary><p>NFS se reserva para una integración Linux/HPC dentro de una VPN administrada. Para clientes externos, HTTPS atraviesa redes corporativas con menos fricción y permite control de acceso, caducidad y auditoría sin exponer el puerto NFS.</p></details>
+          <details><summary>¿Qué validó el piloto de 2025?</summary><p>El inventario automático aceptó 101 conjuntos completos en una celda, sin productos faltantes ni archivos inválidos. Esto valida integridad técnica del lote; no sustituye una validación independiente de nubes para cada aplicación.</p></details>
         </div>
       </div>
     </section>
 
     <section class="cta-section" id="contacto">
       <div class="shell cta-box">
-        <div><span class="eyebrow">Siguiente paso</span><h2>Cuéntanos qué quieres descubrir.</h2><p>Define una zona, una decisión y un periodo. Revisaremos si los datos disponibles permiten diseñar un piloto pequeño, medible y útil.</p></div>
+        <div><span class="eyebrow">Acceso piloto</span><h2>Prueba el ARD en tu propio flujo.</h2><p>Indica una zona, un periodo y cómo planeas leer los datos. Prepararemos una muestra para validar BOA, QAI, acceso HTTPS y procedencia antes de ampliar la cobertura.</p></div>
         <form class="inquiry" id="inquiryForm" action="https://formspree.io/f/meaeryqw" method="post">
           <h3>Registra tu interés</h3>
           <input type="hidden" name="source" value="Sitio web datacube-colombia">
@@ -630,9 +640,9 @@
           </div>
           <label for="org">Organización</label><input id="org" name="org" required placeholder="Nombre de tu organización">
           <label for="sector">Sector</label><select id="sector" name="sector"><option>Agricultura</option><option>Ambiente</option><option>Infraestructura</option><option>Investigación</option><option>Otro</option></select>
-          <label for="interest">Área o lugar de interés</label><input id="interest" name="interest" required placeholder="Ej. cultivos en el Oriente antioqueño">
-          <label for="challenge">Pregunta que quieres responder</label><textarea id="challenge" name="challenge" required placeholder="Ej. ¿Cómo cambió el vigor de los cultivos durante la última temporada?"></textarea>
-          <button class="btn" type="submit">Registrar mi interés</button>
+          <label for="interest">Área y periodo de interés</label><input id="interest" name="interest" required placeholder="Ej. Oriente antioqueño, 2024–2025">
+          <label for="challenge">Flujo técnico previsto</label><textarea id="challenge" name="challenge" required placeholder="Ej. lectura mensual con QGIS y Python; necesito BOA y QAI por HTTPS"></textarea>
+          <button class="btn" type="submit">Solicitar acceso piloto</button>
           <p class="form-note">Al enviar, tus datos se guardarán de forma segura en Formspree para poder responder a tu solicitud.</p>
           <div class="prepared" id="prepared" role="status" aria-live="polite"></div>
         </form>
@@ -640,7 +650,7 @@
     </section>
   </main>
 
-  <footer><div class="shell footer-row"><a class="brand" href="#inicio"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="m5 9 11-5 11 5-11 5L5 9Zm0 6 11 5 11-5M5 21l11 5 11-5" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span><span>datacube-colombia</span></a><span>Cobertura nacional · 1.410 grillas de 30 km · 2026</span><a href="#preguntas">Preguntas frecuentes</a></div></footer>
+  <footer><div class="shell footer-row"><a class="brand" href="#inicio"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="m5 9 11-5 11 5-11 5L5 9Zm0 6 11 5 11-5M5 21l11 5 11-5" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span><span>datacube-colombia</span></a><span>Sentinel-2 ARD · Piloto andino 2025 · BOA + QAI + VZN + HOT + DST</span><a href="#preguntas">Preguntas frecuentes</a></div></footer>
 
   <script>
     const header = document.getElementById('header');
@@ -654,10 +664,10 @@
     navLinks.addEventListener('click', event => { if (event.target.matches('a')) { navLinks.classList.remove('open'); menuToggle.setAttribute('aria-expanded', 'false'); } });
 
     const forceContent = {
-      level1: ['Entrada', 'Landsat y Sentinel-2 observan el territorio', 'Partimos de imágenes de archivo adquiridas para una zona y periodo. Cada escena todavía necesita correcciones, alineación y control de calidad antes de comparar fechas o calcular indicadores.'],
+      level1: ['Entrada', 'Sentinel-2 observa el territorio', 'Partimos de imágenes de archivo adquiridas para una zona y periodo. Cada escena todavía necesita correcciones, alineación y control de calidad antes de comparar fechas o calcular indicadores.'],
       ard: ['Nivel 2', 'FORCE genera datos ARD', 'El procesamiento atmosférico y radiométrico, el uso del relieve, la detección de nubes y sombras y el control geométrico producen reflectancia de superficie e información de calidad por píxel.'],
       cube: ['Estructura', 'Cada píxel ocupa un lugar estable', 'Las fechas y sensores se organizan en una grilla común de celdas sin solapamiento. Esto permite leer el mismo lugar a través del tiempo sin preparar y realinear cada escena de forma manual.'],
-      higher: ['Nivel 3–4', 'La serie temporal se convierte en producto', 'FORCE genera RGB y CIR, calcula índices como NDVI y NBR, crea composiciones, percentiles y tendencias, o ejecuta funciones personalizadas. Así, décadas de observaciones se transforman en información utilizable.']
+      higher: ['Nivel 3–4', 'El usuario crea productos posteriores', 'FORCE puede generar RGB, índices, composiciones, estadísticas y tendencias sobre el ARD. Esos resultados dependen del filtro QAI y del método elegido, por lo que no forman parte del producto observado base.']
     };
     document.getElementById('forceSteps').addEventListener('click', event => {
       const button = event.target.closest('.force-step');
@@ -667,26 +677,6 @@
       document.getElementById('forceLabel').textContent = label;
       document.getElementById('forceTitle').textContent = title;
       document.getElementById('forceText').textContent = text;
-    });
-
-    const recommendations = {
-      'descarga-puntual': ['Validar con una muestra', 'Un recorte piloto con producto derivado y documentación es la forma más rápida de validar valor.'],
-      'descarga-mensual': ['Acordar una entrega periódica', 'Entregas periódicas listas para SIG permiten incorporar el producto sin desarrollar una integración.'],
-      'descarga-continua': ['Diseñar una entrega recurrente', 'Un calendario de entregas organiza el histórico y el soporte sin exigir una integración desde el inicio.'],
-      'notebook-puntual': ['Probar el método', 'Una muestra con metadatos y un notebook de lectura permite validar el método.'],
-      'notebook-mensual': ['Preparar un flujo reproducible', 'Datos periódicos y ejemplos reproducibles sirven a un equipo analítico que trabaja en Python.'],
-      'notebook-continua': ['Diseñar una conexión estable', 'Una conexión estable y un catálogo versionado facilitan automatizar modelos internos.'],
-      'api-puntual': ['Validar antes de integrar', 'Primero valida el producto con una entrega por lote antes de invertir en integración.'],
-      'api-mensual': ['Definir la integración', 'Una integración acordada por volumen y frecuencia evita procesos manuales repetitivos.'],
-      'api-continua': ['Diseñar una operación conectada', 'Catálogo, API y acuerdos de servicio son adecuados para una operación conectada.']
-    };
-    document.getElementById('pathFinder').addEventListener('change', event => {
-      const form = event.currentTarget;
-      const access = new FormData(form).get('access');
-      const frequency = new FormData(form).get('frequency');
-      const [title, text] = recommendations[`${access}-${frequency}`];
-      document.getElementById('resultStep').textContent = title;
-      document.getElementById('resultText').textContent = text;
     });
 
     document.getElementById('inquiryForm').addEventListener('submit', async event => {
@@ -712,7 +702,7 @@
           throw new Error(detail || 'No pudimos registrar tu interés. Inténtalo nuevamente.');
         }
         form.reset();
-        output.textContent = '¡Gracias! Tu interés quedó registrado. Revisaremos tu solicitud y nos pondremos en contacto contigo.';
+        output.textContent = '¡Gracias! Tu solicitud quedó registrada. Revisaremos la cobertura y nos pondremos en contacto contigo.';
       } catch (error) {
         output.textContent = error.message || 'No pudimos registrar tu interés. Inténtalo nuevamente.';
         output.classList.add('error');

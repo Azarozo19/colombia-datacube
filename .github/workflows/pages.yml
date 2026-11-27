@@ -25,6 +25,9 @@ jobs:
       - name: Check out website
         uses: actions/checkout@v6
 
+      - name: Validate static website
+        run: python3 scripts/validate_site.py
+
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
 
